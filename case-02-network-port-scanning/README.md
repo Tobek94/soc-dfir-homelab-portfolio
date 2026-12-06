@@ -71,5 +71,4 @@
 
 ### Raw Telemetry & Network Artifacts
 * [`01-wazuh-suricata-alert.json`](./evidence/01-wazuh-suricata-alert.json) — Suricata IDS alert (`SID 1000001`) ingested into Wazuh SIEM (`Rule 86601`).
-* [`SOC-PORTFOLIO-002.pcapng`](./evidence/SOC-PORTFOLIO-002.pcapng) — Network packet capture containing 4,036 TCP SYN probe conversations *(optional: upload if repository size permits)*.
 
