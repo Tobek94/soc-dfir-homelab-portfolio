@@ -8,7 +8,7 @@
 | :--- | :--- |
 | **Case ID / TLP** | Case #03 / `TLP:CLEAR` |
 | **Severity / Classification** | Medium / Benign (Authorized Phishing Simulation) |
-| **MITRE ATT&CK** | [T1566](https://mitre.org) — Phishing |
+| **MITRE ATT&CK** | [T1566](https://attack.mitre.org/techniques/T1566/) — Phishing |
 | **Detection Source** | Manual Phishing Submission → TheHive, Cortex, MISP, Wazuh |
 | **Target Environment** | Simulated Healthcare Organization (`hospital.example` / `soc-win11`) |
 | **Message Timestamp** | `2026-12-05 22:38:33 UTC` |
