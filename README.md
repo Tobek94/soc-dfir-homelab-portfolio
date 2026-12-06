@@ -1,7 +1,9 @@
 # Hybrid SOC & DFIR Homelab Portfolio
 
 **Incident Triage, Threat Detection & Evidence-Aware Reporting**
+
 Target roles: Junior SOC Analyst / SOC L1 / Junior DFIR Analyst
+
 ---
 
 ## 1. Lab Overview & Engineering Architecture
@@ -12,7 +14,7 @@ To balance high resource requirements with energy efficiency, the containerized 
 
 ### Infrastructure Layout
 * **Virtualization Host (Dell Proxmox):** Hosts the **Wazuh SIEM/XDR** Ubuntu server and the monitored **Windows 11** target endpoint (`soc-win11`, Sysmon + Wazuh Agent).
-* **Containerized Security Stack (Ubuntu 24.04 on WSL2 / 64 GB RAM):** Runs **TheHive**, **Cortex**, **MISP**, **Velociraptor**, and **Greenbone/OpenVAS** via Docker Compose with bounded CPU/memory limits and log rotation.
+* **Containerized Security Stack (Ubuntu 24.04 on WSL2 / 64 GB RAM):** Runs **TheHive**, **Cortex**, **MISP**, **Velociraptor**, and **Greenbone/OpenVAS** via Docker Compose with WSL2-level CPU and memory resource caps and log rotation.
 * **Analyst Workstation (macOS / Mac Mini):** Used for remote SSH management, dashboard triage, and network traffic/PCAP analysis (**Wireshark**, **Suricata**, **Zeek**).
 * **Network & Access Controls:** Isolated to the trusted local subnet using Windows Firewall rules, explicit TCP port forwarding, and configuration rollback points.
 
