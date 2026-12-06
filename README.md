@@ -1,11 +1,6 @@
 # Hybrid SOC & DFIR Homelab Portfolio
 
 **Incident Triage, Threat Detection & Evidence-Aware Reporting**
-
-* **Candidate:** [Imię i Nazwisko]
-* **Background:** IT Operations Engineer (5+ years) transitioning into Security Operations (Tier 1/2 SOC)
-* **Links:** [LinkedIn]([Twój link]) | [Full PDF Portfolio](./SOC_Analyst_Portfolio.pdf)
-
 ---
 
 ## 1. Lab Overview & Engineering Architecture
