@@ -38,6 +38,7 @@ To balance high resource requirements with energy efficiency, the containerized 
 +---------------------------------+   +---------------------------------+
 ```
 
+
 ---
 
 ## 2. Documented Incident Investigations
