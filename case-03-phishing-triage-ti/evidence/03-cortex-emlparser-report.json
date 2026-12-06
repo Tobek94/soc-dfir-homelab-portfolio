@@ -1,0 +1,273 @@
+"summary": {
+    "taxonomies": [
+      {
+        "level": "info",
+        "namespace": "EmlParser",
+        "predicate": "Attachments",
+        "value": 1
+      },
+      {
+        "level": "info",
+        "namespace": "EmlParser",
+        "predicate": "Urls",
+        "value": 0
+      }
+    ]
+  },
+  "full": {
+    "raw_email": "From: IT Support <support@med-access.example>\nTo: employee@hospital.example\nReply-To: verification@account-check.example\nReturn-Path: <bounce@account-check.example>\nSubject: Urgent account verification\nDate: Sat, 05 Dec 2026 23:38:33 +01:00\nMessage-ID: <soc-portfolio-003@med-access.example>\nReceived: from mail.account-check.example (198.51.100.42) by mx.hospital.example\nAuthentication-Results: mx.hospital.example;\n spf=fail smtp.mailfrom=account-check.example;\n dkim=none;\n dmarc=fail header.from=med-access.example\nMIME-Version: 1.0\nContent-Type: multipart/mixed; boundary=\"SOC003\"\n\n--SOC003\nContent-Type: text/plain; charset=UTF-8\n\nDear Employee,\n\nYour medical system account requires urgent verification.\nFailure to complete verification within 60 minutes\nwill result in account suspension.\n\nVerification address:\nhxxps://med-access[.]example/account/verify\n\nPlease review the attached instructions.\n\nIT Support Team\n\n--SOC003\nContent-Type: text/plain; name=\"Account_Verification.txt\"\nContent-Disposition: attachment; filename=\"Account_Verification.txt\"\nContent-Transfer-Encoding: base64\n\nU09DIExBQiAtIEFjY291bnQgdmVyaWZpY2F0aW9uIHNpbXVsYXRpb24uDQo=\n\n--SOC003--",
+    "headers": {
+      "return-path": [
+        "<bounce@account-check.example>"
+      ],
+      "delivered-to": "",
+      "x-delivered-to": "",
+      "from": [
+        "IT Support <support@med-access.example>"
+      ],
+      "to": [
+        "employee@hospital.example"
+      ],
+      "cc": [],
+      "bcc": [],
+      "reply-to": [
+        "verification@account-check.example"
+      ],
+      "subject": [
+        "Urgent account verification"
+      ],
+      "date": "2026-12-05T23:38:33+00:00",
+      "received": [
+        {
+          "src": "from mail.account-check.example (198.51.100.42) by mx.hospital.example",
+          "from": [
+            "198.51.100.42",
+            "mail.account-check.example"
+          ],
+          "by": [
+            "mx.hospital.example"
+          ]
+        }
+      ]
+    },
+    "body": {
+      "text_plain": [
+        {
+          "content_header": {
+            "content-type": [
+              "text/plain; charset=\"UTF-8\""
+            ]
+          },
+          "content": "Dear Employee,\n\nYour medical system account requires urgent verification.\nFailure to complete verification within 60 minutes\nwill result in account suspension.\n\nVerification address:\nhxxps://med-access[.]example/account/verify\n\nPlease review the attached instructions.\n\nIT Support Team\n",
+          "content_type": "text/plain",
+          "hash": "026e79529a535a82a348c95ffc7a09bbbb2ec2c75db3ebfbb26535cb242c51e7",
+          "boundary": "SOC003",
+          "beautified_text": "Dear Employee,\n\nYour medical system account requires urgent verification.\nFailure to complete verification within 60 minutes\nwill result in account suspension.\n\nVerification address:\nhxxps://med-access[.]example/account/verify\n\nPlease review the attached instructions.\n\nIT Support Team\n"
+        }
+      ],
+      "text_html": []
+    },
+    "attachments": [
+      {
+        "filename": "Account_Verification.txt",
+        "size": 44,
+        "extension": "txt",
+        "hash": {
+          "md5": "83ffdc669ff5b88b0d49862f1a0bacae",
+          "sha1": "9ea82caf6a2a50b61ee2b9f69f3bd94bbca2d104",
+          "sha256": "a58b645b5c98fa7419affada70076d3ceaf5bf3d5412b4240633aee430ec37c1",
+          "sha512": "0819a056aa746de0c6d47bbcd0043f9269df590424239e45c376230946f71ccfe909544cbbb29ad580291d4dcb037a1515cc6249e5b91516078912c9691b835d"
+        },
+        "mime_type": "ASCII text, with CRLF line terminators",
+        "mime_type_short": "text/plain",
+        "raw": "U09DIExBQiAtIEFjY291bnQgdmVyaWZpY2F0aW9uIHNpbXVsYXRpb24uDQo=",
+        "content_header": {
+          "content-type": [
+            "text/plain; name=\"Account_Verification.txt\""
+          ],
+          "content-disposition": [
+            "attachment; filename=\"Account_Verification.txt\""
+          ],
+          "content-transfer-encoding": [
+            "base64"
+          ]
+        },
+        "mime": "ASCII text, with CRLF line terminators"
+      }
+    ],
+    "iocs": {
+      "ip": [
+        {
+          "data": "198.51.100.42",
+          "tag": [
+            "header:Received",
+            "mail-relay"
+          ]
+        }
+      ],
+      "domain": [
+        {
+          "data": "mx.hospital.example",
+          "tag": [
+            "header:Received",
+            "mail-relay"
+          ]
+        },
+        {
+          "data": "mail.account-check.example",
+          "tag": [
+            "header:Received",
+            "mail-relay"
+          ]
+        },
+        {
+          "data": "med-access.example",
+          "tag": [
+            "header:From",
+            "sender-domain"
+          ]
+        },
+        {
+          "data": "account-check.example",
+          "tag": [
+            "header:Reply-To",
+            "reply-to-domain"
+          ]
+        }
+      ],
+      "url": [],
+      "email": [
+        {
+          "data": "support@med-access.example",
+          "tag": [
+            "header:From",
+            "envelope"
+          ]
+        },
+        {
+          "data": "verification@account-check.example",
+          "tag": [
+            "header:Reply-To",
+            "envelope"
+          ]
+        }
+      ],
+      "hash": [
+        {
+          "hash": "a58b645b5c98fa7419affada70076d3ceaf5bf3d5412b4240633aee430ec37c1",
+          "filename": "Account_Verification.txt",
+          "tag": [
+            "content-type:text/plain"
+          ]
+        }
+      ],
+      "files": []
+    }
+  },
+  "success": true,
+  "artifacts": [
+    {
+      "dataType": "file",
+      "message": null,
+      "tags": [
+        "body:attachment",
+        "autoImport:true",
+        "content-type:text/plain"
+      ],
+      "tlp": 2,
+      "attachment": {
+        "contentType": "application/octet-stream",
+        "id": "a58b645b5c98fa7419affada70076d3ceaf5bf3d5412b4240633aee430ec37c1",
+        "name": "Account_Verification.txt",
+        "size": 44
+      }
+    },
+    {
+      "data": "mail.account-check.example",
+      "dataType": "domain",
+      "message": null,
+      "tags": [
+        "header:Received",
+        "mail-relay"
+      ],
+      "tlp": 2
+    },
+    {
+      "data": "a58b645b5c98fa7419affada70076d3ceaf5bf3d5412b4240633aee430ec37c1",
+      "dataType": "hash",
+      "message": null,
+      "tags": [
+        "body:attachment",
+        "autoImport:true",
+        "content-type:text/plain"
+      ],
+      "tlp": 2
+    },
+    {
+      "data": "mx.hospital.example",
+      "dataType": "domain",
+      "message": null,
+      "tags": [
+        "header:Received",
+        "mail-relay"
+      ],
+      "tlp": 2
+    },
+    {
+      "data": "account-check.example",
+      "dataType": "domain",
+      "message": null,
+      "tags": [
+        "header:Reply-To",
+        "reply-to-domain"
+      ],
+      "tlp": 2
+    },
+    {
+      "data": "support@med-access.example",
+      "dataType": "mail",
+      "message": null,
+      "tags": [
+        "header:From",
+        "envelope",
+        "autoImport:true"
+      ],
+      "tlp": 2
+    },
+    {
+      "data": "med-access.example",
+      "dataType": "domain",
+      "message": null,
+      "tags": [
+        "header:From",
+        "sender-domain"
+      ],
+      "tlp": 2
+    },
+    {
+      "data": "198.51.100.42",
+      "dataType": "ip",
+      "message": null,
+      "tags": [
+        "header:Received",
+        "mail-relay",
+        "autoImport:true"
+      ],
+      "tlp": 2
+    },
+    {
+      "data": "Account_Verification.txt",
+      "dataType": "filename",
+      "message": null,
+      "tags": [
+        "body:attachment",
+        "autoImport:true",
+        "content-type:text/plain"
+      ],
+      "tlp": 2
+    },
+    {
+      "data": "verification@account-check.example",
+      "dataType": "mail",
+      "message": null,
+      "tags"
