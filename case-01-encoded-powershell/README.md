@@ -80,12 +80,12 @@ Start-Sleep -Seconds 3600
 ---
 
 ## 5. Supporting Evidence
-* [`evidence/01alert.json`](./evidence/01alert.json) — Raw Wazuh / Sysmon alert telemetry.
 
-### Wireshark TCP Conversations (Vertical Port Scan)
-![Wireshark Conversations](./evidence/02-wireshark-conversations.png)
+### Wazuh SIEM Detection View (Rule 92057 / MITRE T1059.001)
+![Wazuh Encoded PowerShell Alert](./evidence/04-wazuh-alert-view.png)
 
-### Wazuh SIEM 24-Hour Scope Query
-![Wazuh Scope](./evidence/03-wazuh-scope-query.png)
+### Raw Telemetry & Forensic Artifacts
+* [`01-wazuh-sysmon-alert.json`](./evidence/01-wazuh-sysmon-alert.json) — Raw Wazuh / Sysmon Event ID 1 JSON telemetry (`PID 4376`, `PPID 10412`, Base64/UTF-16LE command line).
+* [`02-velociraptor-process-evidence.json`](./evidence/02-velociraptor-process-evidence.json) — Velociraptor live-response process metadata, token privileges (`SeDebugPrivilege`), file hashes, and Microsoft Authenticode signature verification.
+* [`03-wazuh-scope-export.csv`](./evidence/03-wazuh-scope-export.csv) — Wazuh 24-hour alert scope export confirming single-host activity (`soc-win11`).
 
-* Raw Alert Telemetry: [`01-wazuh-suricata-alert.json`](./evidence/01-wazuh-suricata-alert.json)
