@@ -8,7 +8,7 @@
 | :--- | :--- |
 | **Case ID / TLP** | Case #01 / `TLP:CLEAR` |
 | **Severity / Classification** | Medium / Benign (Authorized Homelab Simulation) |
-| **MITRE ATT&CK** | [T1059.001](https://mitre.org) — Command and Scripting Interpreter: PowerShell |
+| **MITRE ATT&CK** | [T1059.001](https://attack.mitre.org/techniques/T1059/001/) — Command and Scripting Interpreter: PowerShell |
 | **Detection Source** | Wazuh SIEM (Rule `92057`, Level `12/15`) + Sysmon Event ID `1` |
 | **Affected Endpoint** | `soc-win11` (Wazuh Agent ID `003`) |
 | **Alert Timestamp** | `2026-12-05 19:48:47.840 UTC` |
@@ -22,7 +22,7 @@
 ### Step 01 — Detection Validation
 * **Telemetry Source:** Wazuh SIEM correlated with Sysmon `Event ID 1` (Process Creation).
 * **Rule Details:** Wazuh Rule `92057` (*PowerShell process spawned with encoded command and hidden window*), Rule Level `12/15`.
-* **Validation:** Raw JSON telemetry (`evidence/01alert.json`) confirmed that the execution flags matched suspicious obfuscation and evasion patterns (`T1059.001`), warranting full triage.
+* **Validation:** Raw JSON telemetry (`evidence/01-wazuh-sysmon-alert.json`) confirmed that the execution flags matched suspicious obfuscation and evasion patterns (`T1059.001`), warranting full triage.
 
 ### Step 02 — Process Tree & Binary Metadata Review
 Inspection of the process execution chain confirmed a Living-off-the-Land Binary (LOLBin) pattern where a legitimate Windows binary was invoked with suspicious arguments:
@@ -72,7 +72,7 @@ Start-Sleep -Seconds 3600
 * **Final Classification:** Benign activity — authorized security simulation.
 * **Actions Taken:** Verified process termination and confirmed cleanup of `SOC-LAB-PORTFOLIO-01.txt`. Case closed without escalation.
 * **Production Playbook (If Confirmed Malicious):**
-  1. Isolate `soc-win11` from the network via Wazuh Active Response.
+  1. Isolate the affected endpoint using available EDR, firewall, or network access controls.
   2. Terminate child PID `4376` and parent PID `10412`.
   3. Collect memory dump and forensic triage package via Velociraptor.
   4. Reset credentials and revoke active sessions for the compromised user account.
