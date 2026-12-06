@@ -81,4 +81,11 @@ Start-Sleep -Seconds 3600
 
 ## 5. Supporting Evidence
 * [`evidence/01alert.json`](./evidence/01alert.json) — Raw Wazuh / Sysmon alert telemetry.
-* *(Optional: Add screenshot of Wazuh / TheHive alert view here, e.g., `![Wazuh Alert](../assets/case01-wazuh.png)`)*
+
+### Wireshark TCP Conversations (Vertical Port Scan)
+![Wireshark Conversations](./evidence/02-wireshark-conversations.png)
+
+### Wazuh SIEM 24-Hour Scope Query
+![Wazuh Scope](./evidence/03-wazuh-scope-query.png)
+
+* Raw Alert Telemetry: [`01-wazuh-suricata-alert.json`](./evidence/01-wazuh-suricata-alert.json)
