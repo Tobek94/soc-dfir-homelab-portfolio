@@ -62,6 +62,14 @@
 ---
 
 ## 5. Supporting Evidence
-* [`evidence/SOC-PORTFOLIO-002.pcapng`](./evidence/SOC-PORTFOLIO-002.pcapng) — Network packet capture analyzed in Wireshark.
-* [`evidence/SOC-PORTFOLIO-002-E03-Wireshark-Conversations.png`](./evidence/SOC-PORTFOLIO-002-E03-Wireshark-Conversations.png) — TCP conversations breakdown.
-* [`evidence/SOC-PORTFOLIO-002-E05-Wazuh-Scope.png`](./evidence/SOC-PORTFOLIO-002-E05-Wazuh-Scope.png) — Wazuh 24-hour alert scope query.
+
+### Wireshark TCP Conversations (Vertical Port Scan Pattern)
+![Wireshark TCP Conversations](./evidence/02-wireshark-conversations.png)
+
+### Wazuh SIEM 24-Hour Scope Query (Suricata SID 1000001)
+![Wazuh Suricata Scope Query](./evidence/03-wazuh-scope-query.png)
+
+### Raw Telemetry & Network Artifacts
+* [`01-wazuh-suricata-alert.json`](./evidence/01-wazuh-suricata-alert.json) — Suricata IDS alert (`SID 1000001`) ingested into Wazuh SIEM (`Rule 86601`).
+* [`SOC-PORTFOLIO-002.pcapng`](./evidence/SOC-PORTFOLIO-002.pcapng) — Network packet capture containing 4,036 TCP SYN probe conversations *(optional: upload if repository size permits)*.
+
