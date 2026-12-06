@@ -8,7 +8,7 @@
 | :--- | :--- |
 | **Case ID / TLP** | Case #02 / `TLP:CLEAR` |
 | **Severity / Classification** | Low / True Positive (Authorized Internal Reconnaissance) |
-| **MITRE ATT&CK** | [T1046](https://mitre.org) — Network Service Discovery |
+| **MITRE ATT&CK** | [T1046](https://attack.mitre.org/techniques/T1046/) — Network Service Discovery |
 | **Detection Source** | Suricata IDS (SID `1000001`) integrated with Wazuh SIEM (Rule `86601`) |
 | **Source → Destination** | `192.168.1.125` (Mac Mini) → `192.168.1.17` (`soc-win11`) |
 | **Event Timestamp** | `2026-12-05 21:15:15 UTC` |
