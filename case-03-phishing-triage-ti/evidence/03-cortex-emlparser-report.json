@@ -267,10 +267,16 @@
       ],
       "tlp": 2
     },
-    {
+       {
       "data": "verification@account-check.example",
       "dataType": "mail",
       "message": null,
-      "tags"
+      "tags": [
+        "header:Reply-To",
+        "envelope",
+        "autoImport:true"
+      ],
+      "tlp": 2
     }
+  ]
 }
