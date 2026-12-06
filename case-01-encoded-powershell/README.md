@@ -39,8 +39,8 @@ Inspection of the process execution chain confirmed a Living-off-the-Land Binary
 The Base64 / UTF-16LE encoded command-line argument was extracted and decoded:
 
 ```powershell
-m="env:TEMP\SOC-LAB-PORTFOLIO-01.txt";
-"Benign SOC portfolio simulation" | Set-Content \$m;
+$m="$env:TEMP\SOC-LAB-PORTFOLIO-01.txt"
+"Benign SOC portfolio simulation" | Set-Content $m
 Start-Sleep -Seconds 3600
 ```
 
