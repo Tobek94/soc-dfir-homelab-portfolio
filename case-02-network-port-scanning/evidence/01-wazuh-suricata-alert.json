@@ -1,0 +1,80 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.12.05",
+  "_id": "kMMkSKIB5O1_naPaygNJ",
+  "_score": 1,
+  "_source": {
+    "agent": {
+      "name": "soc-wazuh",
+      "id": "000"
+    },
+    "manager": {
+      "name": "soc-wazuh"
+    },
+    "data": {
+      "pcap_cnt": "2179",
+      "ip_v": "4",
+      "src_ip": "192.168.1.125",
+      "src_port": "64583",
+      "event_type": "alert",
+      "alert": {
+        "severity": "2",
+        "signature_id": "1000001",
+        "rev": "1",
+        "gid": "1",
+        "signature": "SOC LAB - Possible TCP SYN port scan",
+        "action": "allowed",
+        "category": "Attempted Information Leak"
+      },
+      "flow_id": "709827072388048.000000",
+      "dest_ip": "192.168.1.17",
+      "proto": "TCP",
+      "dest_port": "135",
+      "pkt_src": "wire/pcap",
+      "flow": {
+        "src_ip": "192.168.1.125",
+        "src_port": "64583",
+        "pkts_toserver": "2",
+        "dest_ip": "192.168.1.17",
+        "start": "2026-12-05T21:15:14.689557+0000",
+        "bytes_toclient": "0",
+        "bytes_toserver": "156",
+        "pkts_toclient": "0",
+        "dest_port": "135"
+      },
+      "timestamp": "2026-12-05T21:15:15.690581+0000",
+      "direction": "to_server"
+    },
+    "rule": {
+      "firedtimes": 1,
+      "mail": false,
+      "level": 3,
+      "description": "Suricata: Alert - SOC LAB - Possible TCP SYN port scan",
+      "groups": [
+        "ids",
+        "suricata"
+      ],
+      "id": "86601"
+    },
+    "decoder": {
+      "name": "json"
+    },
+    "input": {
+      "type": "log"
+    },
+    "@timestamp": "2026-12-05T21:38:19.376Z",
+    "location": "/var/log/suricata/eve.json",
+    "id": "1796506699.5607229",
+    "timestamp": "2026-12-05T21:38:19.376+0000"
+  },
+  "fields": {
+    "timestamp": [
+      "2026-12-05T21:38:19.376Z"
+    ],
+    "@timestamp": [
+      "2026-12-05T21:38:19.376Z"
+    ],
+    "data.timestamp": [
+      "2026-12-05T21:15:15.690Z"
+    ]
+  }
+}
