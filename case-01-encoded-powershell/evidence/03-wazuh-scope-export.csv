@@ -1,0 +1,2 @@
+timestamp,agent.name,rule.description,rule.level,rule.id
+"Dec 5, 2026 @ 20:48:47.840",soc-win11,Powershell.exe spawned a powershell process which executed a base64 encoded command,12,92057

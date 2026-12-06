@@ -1,0 +1,102 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.12.05",
+  "_id": "TMPAR6IB5O1_naPamQIF",
+  "_score": 1,
+  "_source": {
+    "agent": {
+      "ip": "192.168.1.17",
+      "name": "soc-win11",
+      "id": "003"
+    },
+    "manager": {
+      "name": "soc-wazuh"
+    },
+    "data": {
+      "win": {
+        "eventdata": {
+          "originalFileName": "PowerShell.EXE",
+          "image": "C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe",
+          "product": "Microsoft® Windows® Operating System",
+          "parentProcessGuid": "{44b6c7be-50e8-6b14-d202-000000000a00}",
+          "description": "Windows PowerShell 5.1",
+          "logonGuid": "{44b6c7be-50bf-6b14-f9a5-ac0000000000}",
+          "parentCommandLine": "\\\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\\\"",
+          "processGuid": "{44b6c7be-6a9c-6b14-be03-000000000a00}",
+          "logonId": "0xaca5f9",
+          "parentProcessId": "10412",
+          "processId": "4376",
+          "currentDirectory": "C:\\\\WINDOWS\\\\system32\\\\",
+          "utcTime": "2026-12-05 19:48:44.692",
+          "hashes": "SHA256=D8F182560210D43BAAF767D482AD1DC1207372522E91413B9D5E515A875E552D",
+          "parentImage": "C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe",
+          "company": "Microsoft Corporation",
+          "commandLine": "\\\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\\\" -NoProfile -WindowStyle Hidden -EncodedCommand JABtAD0AIgAkAGUAbgB2ADoAVABFAE0AUABcAFMATwBDAC0ATABBAEIALQBQAE8AUgBUAEYATwBMAEkATwAtADAAMQAuAHQAeAB0ACIAOwAgACIAQgBlAG4AaQBnAG4AIABTAE8AQwAgAHAAbwByAHQAZgBvAGwAaQBvACAAcwBpAG0AdQBsAGEAdABpAG8AbgAiACAAfAAgAFMAZQB0AC0AQwBvAG4AdABlAG4AdAAgACQAbQA7ACAAUwB0AGEAcgB0AC0AUwBsAGUAZQBwACAALQBTAGUAYwBvAG4AZABzACAAMwA2ADAAMAA=",
+          "integrityLevel": "High",
+          "fileVersion": "10.0.26100.9818 (WinBuild.160101.0800)",
+          "user": "soc-win11\\\\soc-user",
+          "terminalSessionId": "2",
+          "parentUser": "soc-win11\\\\soc-user"
+        },
+        "system": {
+          "eventID": "1",
+          "keywords": "0x8000000000000000",
+          "providerGuid": "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}",
+          "level": "4",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "opcode": "0",
+          "message": "\"Process Create:\r\nRuleName: -\r\nUtcTime: 2026-12-05 19:48:44.692\r\nProcessGuid: {44b6c7be-6a9c-6b14-be03-000000000a00}\r\nProcessId: 4376\r\nImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nFileVersion: 10.0.26100.9818 (WinBuild.160101.0800)\r\nDescription: Windows PowerShell 5.1\r\nProduct: Microsoft® Windows® Operating System\r\nCompany: Microsoft Corporation\r\nOriginalFileName: PowerShell.EXE\r\nCommandLine: \"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -WindowStyle Hidden -EncodedCommand JABtAD0AIgAkAGUAbgB2ADoAVABFAE0AUABcAFMATwBDAC0ATABBAEIALQBQAE8AUgBUAEYATwBMAEkATwAtADAAMQAuAHQAeAB0ACIAOwAgACIAQgBlAG4AaQBnAG4AIABTAE8AQwAgAHAAbwByAHQAZgBvAGwAaQBvACAAcwBpAG0AdQBsAGEAdABpAG8AbgAiACAAfAAgAFMAZQB0AC0AQwBvAG4AdABlAG4AdAAgACQAbQA7ACAAUwB0AGEAcgB0AC0AUwBsAGUAZQBwACAALQBTAGUAYwBvAG4AZABzACAAMwA2ADAAMAA= \r\nCurrentDirectory: C:\\WINDOWS\\system32\\\r\nUser: soc-win11\\soc-user\r\nLogonGuid: {44b6c7be-50bf-6b14-f9a5-ac0000000000}\r\nLogonId: 0xACA5F9\r\nTerminalSessionId: 2\r\nIntegrityLevel: High\r\nHashes: SHA256=D8F182560210D43BAAF767D482AD1DC1207372522E91413B9D5E515A875E552D\r\nParentProcessGuid: {44b6c7be-50e8-6b14-d202-000000000a00}\r\nParentProcessId: 10412\r\nParentImage: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\r\nParentCommandLine: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" \r\nParentUser: soc-win11\\soc-user\"",
+          "version": "5",
+          "systemTime": "2026-12-05T19:48:44.9142004Z",
+          "eventRecordID": "4788",
+          "threadID": "4840",
+          "computer": "soc-win11",
+          "task": "1",
+          "processID": "3856",
+          "severityValue": "INFORMATION",
+          "providerName": "Microsoft-Windows-Sysmon"
+        }
+      }
+    },
+    "rule": {
+      "firedtimes": 3,
+      "mail": true,
+      "level": 12,
+      "description": "Powershell.exe spawned a powershell process which executed a base64 encoded command",
+      "groups": [
+        "sysmon",
+        "sysmon_eid1_detections",
+        "windows"
+      ],
+      "mitre": {
+        "technique": [
+          "PowerShell"
+        ],
+        "id": [
+          "T1059.001"
+        ],
+        "tactic": [
+          "Execution"
+        ]
+      },
+      "id": "92057"
+    },
+    "decoder": {
+      "name": "windows_eventchannel"
+    },
+    "input": {
+      "type": "log"
+    },
+    "@timestamp": "2026-12-05T19:48:47.840Z",
+    "location": "EventChannel",
+    "id": "1796500127.5303366",
+    "timestamp": "2026-12-05T19:48:47.840+0000"
+  },
+  "fields": {
+    "timestamp": [
+      "2026-12-05T19:48:47.840Z"
+    ],
+    "@timestamp": [
+      "2026-12-05T19:48:47.840Z"
+    ]
+  }
+}
