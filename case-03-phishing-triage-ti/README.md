@@ -81,5 +81,13 @@ Analysis of `Suspicious_Email.eml` (`1,168 bytes`, SHA-256: `3ebb65ce2b86d844bdf
 ---
 
 ## 5. Supporting Evidence
-* [`evidence/SOC-PORTFOLIO-003-E04-MISP.png`](./evidence/SOC-PORTFOLIO-003-E04-MISP.png) — MISP event with classified observables.
-* [`evidence/SOC-PORTFOLIO-003-E05-Wazuh-DNS.png`](./evidence/SOC-PORTFOLIO-003-E05-Wazuh-DNS.png) — Wazuh endpoint telemetry and DNS scope review.
+
+### MISP Threat Intelligence Event & Extracted Observables
+![MISP Event Attributes](./evidence/01-misp-event-attributes.png)
+
+### Wazuh SIEM Endpoint & DNS Threat Hunting Query
+![Wazuh DNS Scope Query](./evidence/02-wazuh-dns-scope.png)
+
+### Raw Artifacts & Analyzer Output
+* [`03-cortex-emlparser-report.json`](./evidence/03-cortex-emlparser-report.json) — Full Cortex `EmlParser` JSON output containing raw email headers, MIME attachment hashes, and extracted IOCs.
+
