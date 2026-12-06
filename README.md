@@ -1,6 +1,7 @@
 # Hybrid SOC & DFIR Homelab Portfolio
 
 **Incident Triage, Threat Detection & Evidence-Aware Reporting**
+Target roles: Junior SOC Analyst / SOC L1 / Junior DFIR Analyst
 ---
 
 ## 1. Lab Overview & Engineering Architecture
